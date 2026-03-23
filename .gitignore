@@ -6,3 +6,5 @@ terraform.tfstate.backup
 *.tfvars
 .env
 node_modules/
+CLAUDE.md
+HANDOVER.md
