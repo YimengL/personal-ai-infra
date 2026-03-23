@@ -9,6 +9,11 @@ resource "cloudflare_d1_database" "home_automation" {
   name = "home-automation"
 }
 
+resource "cloudflare_r2_bucket" "mails" {
+  account_id = var.cloudflare_account_id
+  name = "mails"
+}
+
 
 # resource "cloudflare_workers_script" "hello_world" {
 #   account_id  = var.cloudflare_account_id
